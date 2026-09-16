@@ -101,15 +101,15 @@ const blogPosts = [
 export default function BottomSections() {
   const partners = [
     {
-      name: "Google Cloud",
+      name: "Apple",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24">
-          <path fill="#4285F4" d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#ffffff">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.35c.66-.8 1.11-1.92.99-3.04-.96.04-2.13.64-2.82 1.44-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.18-.56 2.84-1.36z"/>
         </svg>
       )
     },
     {
-      name: "Microsoft 365",
+      name: "Microsoft",
       svg: (
         <svg className="w-7 h-7" viewBox="0 0 23 23">
           <rect x="0" y="0" width="10" height="10" fill="#f25022" />
@@ -120,29 +120,28 @@ export default function BottomSections() {
       )
     },
     {
-      name: "AWS",
+      name: "Dell Technologies",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
-          <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#ff9900" />
-          <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#ff9900" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#007db8">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15H9V7h2v10zm4 0h-2V7h2v10z"/>
         </svg>
       )
     },
     {
-      name: "Jio Fiber",
+      name: "HP",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24">
-          <circle cx="12" cy="12" r="10" stroke="#0059c3" strokeWidth="2.5" fill="none" />
-          <circle cx="12" cy="12" r="6" stroke="#00a8e8" strokeWidth="2" fill="none" />
-          <circle cx="12" cy="12" r="2" fill="#0059c3" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#0096d6">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M9 7l-2 10h2l2-10H9zm5 0l-2 10h2l2-10h-2z" fill="#ffffff" />
         </svg>
       )
     },
     {
-      name: "Sophos",
+      name: "Lenovo",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#0055ff" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#e2231a">
+          <rect x="2" y="7" width="20" height="10" rx="2" />
+          <text x="5" y="14" fill="#ffffff" fontSize="6" fontWeight="bold" fontFamily="sans-serif">Lenovo</text>
         </svg>
       )
     },
@@ -160,7 +159,7 @@ export default function BottomSections() {
       )
     },
     {
-      name: "Fortinet",
+      name: "Fortinet / SonicWall",
       svg: (
         <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
           <rect x="3" y="3" width="18" height="18" rx="2" stroke="#c32026" strokeWidth="2.5" />
@@ -169,21 +168,28 @@ export default function BottomSections() {
       )
     },
     {
-      name: "Zoho",
+      name: "Sophos / Cyberoam",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24">
-          <rect x="2" y="2" width="8" height="8" rx="1" fill="#e53935" />
-          <rect x="14" y="2" width="8" height="8" rx="1" fill="#1e88e5" />
-          <rect x="2" y="14" width="8" height="8" rx="1" fill="#43a047" />
-          <rect x="14" y="14" width="8" height="8" rx="1" fill="#fdd835" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#0055ff" />
         </svg>
       )
     },
     {
-      name: "Salesforce",
+      name: "VMware",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#00a1e0">
-          <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#607078">
+          <path d="M2 6h20v12H2z" fill="none" stroke="#717073" strokeWidth="2"/>
+          <path d="M6 10l3 4 3-4M12 10l3 4 3-4" stroke="#0095d9" strokeWidth="2" strokeLinecap="round"/>
+        </svg>
+      )
+    },
+    {
+      name: "AWS",
+      svg: (
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L2 7l10 5 10-5-10-5z" fill="#ff9900" />
+          <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#ff9900" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       )
     },
@@ -196,20 +202,46 @@ export default function BottomSections() {
       )
     },
     {
-      name: "Dropbox",
+      name: "APC by Schneider",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#0061ff">
-          <path d="M6 2L1 5.3l5 3.3 5-3.3L6 2zm12 0l-5 3.3 5 3.3 5-3.3L18 2zM1 12l5 3.3 5-3.3-5-3.3-5 3.3zm17-3.3l-5 3.3 5 3.3 5-3.3-5-3.3zM6 16.3l6 4 6-4-6-4.1-6 4.1z" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#ed1c24">
+          <path d="M12 2L2 22h5l2.5-5h5l2.5 5h5L12 2zm0 6l3.5 7h-7L12 8z"/>
         </svg>
       )
     },
     {
-      name: "Trend Micro",
+      name: "Hikvision",
       svg: (
-        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none">
-          <path d="M12 2a10 10 0 1010 10" stroke="#d8232a" strokeWidth="2.5" />
-          <path d="M12 6a6 6 0 106 6" stroke="#d8232a" strokeWidth="2" />
-          <circle cx="12" cy="12" r="2" fill="#d8232a" />
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#e60012">
+          <path d="M2 8h20v8H2z" fill="#c32026"/>
+          <circle cx="12" cy="12" r="2" fill="#ffffff"/>
+        </svg>
+      )
+    },
+    {
+      name: "Jabra",
+      svg: (
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#ffcc00">
+          <rect x="2" y="6" width="20" height="12" rx="3" fill="#ffcc00"/>
+          <text x="5" y="14" fill="#000000" fontSize="5" fontWeight="bold" fontFamily="sans-serif">Jabra</text>
+        </svg>
+      )
+    },
+    {
+      name: "Citrix",
+      svg: (
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#000000">
+          <circle cx="12" cy="12" r="9" stroke="#888888" strokeWidth="2" fill="none"/>
+          <text x="5" y="15" fill="#ffffff" fontSize="6" fontWeight="bold" fontFamily="sans-serif">citrix</text>
+        </svg>
+      )
+    },
+    {
+      name: "Samsung",
+      svg: (
+        <svg className="w-7 h-7" viewBox="0 0 24 24" fill="#1428a0">
+          <ellipse cx="12" cy="12" rx="10" ry="6" fill="#1428a0"/>
+          <text x="4" y="14" fill="#ffffff" fontSize="4.5" fontWeight="bold" fontFamily="sans-serif">SAMSUNG</text>
         </svg>
       )
     }
