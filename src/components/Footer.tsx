@@ -27,7 +27,7 @@ export default function Footer() {
         {/* Company Info */}
         <div className="flex flex-col gap-4">
           <Link href="/" className="flex items-center gap-3.5">
-            <div className="relative w-14 h-14 rounded-2xl overflow-hidden bg-white/10 border border-white/20 p-1 flex items-center justify-center shrink-0 shadow-lg shadow-blue-500/10">
+            <div className="relative w-14 h-14 rounded-2xl overflow-hidden bg-white border border-white/20 p-1 flex items-center justify-center shrink-0 shadow-lg shadow-blue-500/10">
               <img src="/logo-icon.png" alt="SkyEagle Logo" className="w-full h-full object-contain" />
             </div>
             <span className="text-xl font-extrabold tracking-tight text-white">

@@ -34,7 +34,7 @@ export default function Preloader() {
           className="fixed inset-0 z-[9999] bg-[#050816] flex flex-col items-center justify-center gap-4"
         >
           {/* Glowing Center Logo Symbol */}
-          <div className="relative w-24 h-24 rounded-2xl overflow-hidden bg-white/10 border border-primary/40 p-1 flex items-center justify-center shadow-2xl shadow-blue-500/30">
+          <div className="relative w-24 h-24 rounded-2xl overflow-hidden bg-white border border-primary/40 p-1.5 flex items-center justify-center shadow-2xl shadow-blue-500/30">
             <img src="/logo-icon.png" alt="SkyEagle Logo" className="w-full h-full object-contain animate-pulse" />
           </div>
           
