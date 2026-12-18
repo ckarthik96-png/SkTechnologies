@@ -21,7 +21,7 @@ function clamp(v) { return Math.min(1, Math.max(0, v)); }
 async function baseDoc() {
   const doc = await PDFDocument.create();
   doc.setAuthor("SkyEagle Technologies");
-  doc.setCreator("SkyEagle Technologies -- skyeagletechno.shawanreddy.com");
+  doc.setCreator("SkyEagle Technologies -- skyeaglestechno.com");
   return doc;
 }
 
@@ -138,7 +138,7 @@ async function buildCompanyProfile() {
   cover.drawRectangle({ x: 0, y: 0, width, height: 90, color: SLATE_DK });
   cover.drawText("SkyEagle Technologies", { x: 40, y: 65, size: 11, font: fontB, color: WHITE });
   cover.drawText("No.632D, 3rd Floor, 2nd Cross, 2nd Main, RBI Layout, 7th Phase, JP nagar, Bangalore- 560078", { x: 40, y: 50, size: 8, font: fontR, color: SLATE });
-  cover.drawText("+91 93534 27314  |  sales@skyeagletechno.com  |  skyeagletechno.shawanreddy.com", { x: 40, y: 35, size: 9, font: fontR, color: SLATE });
+  cover.drawText("+91 93534 27314  |  sales@skyeagletechno.com  |  skyeaglestechno.com", { x: 40, y: 35, size: 9, font: fontR, color: SLATE });
   cover.drawText("Confidential -- 2025", { x: width - 120, y: 20, size: 8, font: fontR, color: SLATE });
 
   // ---- PAGE 2: ABOUT + SERVICES ----
@@ -231,7 +231,7 @@ async function buildCompanyProfile() {
   y = drawKeyValue(p3, "Address", "No.632D, 3rd Floor, 2nd Cross, 2nd Main, RBI Layout, 7th Phase, JP nagar, Bangalore- 560078", fontR, fontB, y);
   y = drawKeyValue(p3, "Phone / WhatsApp", "+91 93534 27314 (Saarika)", fontR, fontB, y);
   y = drawKeyValue(p3, "Email", "sales@skyeagletechno.com", fontR, fontB, y);
-  y = drawKeyValue(p3, "Website", "https://skyeagletechno.shawanreddy.com", fontR, fontB, y);
+  y = drawKeyValue(p3, "Website", "https://skyeaglestechno.com", fontR, fontB, y);
   y = drawKeyValue(p3, "Working Hours", "Monday - Saturday, 9:00 AM - 7:00 PM IST", fontR, fontB, y);
 
   drawFooter(p3, fontR, 3, 3);
@@ -608,7 +608,7 @@ async function buildProductCatalog() {
   p3.drawRectangle({ x: 40, y: y - 35, width: 515, height: 55, color: rgb(0.08, 0.17, 0.4), borderRadius: 4 });
   p3.drawText("Request a Quote or Free Site Assessment", { x: 60, y: y + 8, size: 12, font: fontB, color: WHITE });
   p3.drawText("Call / WhatsApp:  +91 93534 27314  |  Email:  sales@skyeagletechno.com", { x: 60, y: y - 10, size: 9.5, font: fontR, color: SLATE });
-  p3.drawText("Website:  https://skyeagletechno.shawanreddy.com", { x: 60, y: y - 25, size: 9.5, font: fontR, color: ACCENT });
+  p3.drawText("Website:  https://skyeaglestechno.com", { x: 60, y: y - 25, size: 9.5, font: fontR, color: ACCENT });
 
   drawFooter(p3, fontR, 3, 3);
 

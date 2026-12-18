@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   authors: [{ name: "SkyEagle Technologies" }],
   openGraph: {
     type: "website",
-    url: "https://skyeagletechno.com",
+    url: "https://skyeaglestechno.com",
     title: "SkyEagle Technologies | IT Infrastructure, Networking & Cyber Security Solutions",
     description: "SkyEagle Technologies provides IT Infrastructure, Networking, Cyber Security, Cloud Solutions, Microsoft 365, CCTV, Firewall Installation, AMC Support, and Enterprise Technology Services in Bengaluru.",
     siteName: "SkyEagle Technologies",
@@ -52,9 +52,9 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "SkyEagle Technologies",
-  "image": "https://skyeagletechno.com/logo.png",
-  "@id": "https://skyeagletechno.com/#localbusiness",
-  "url": "https://skyeagletechno.com",
+  "image": "https://skyeaglestechno.com/logo.png",
+  "@id": "https://skyeaglestechno.com/#localbusiness",
+  "url": "https://skyeaglestechno.com",
   "telephone": "+919353427314",
   "address": {
     "@type": "PostalAddress",
