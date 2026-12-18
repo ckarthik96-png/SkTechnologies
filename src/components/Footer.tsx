@@ -69,6 +69,9 @@ export default function Footer() {
               <Link href="/services" className="text-xs text-slate-400 hover:text-primary transition-colors">IT Services</Link>
             </li>
             <li>
+              <Link href="/products" className="text-xs text-slate-400 hover:text-primary transition-colors">Products &amp; Licensing</Link>
+            </li>
+            <li>
               <Link href="/data-recovery" className="text-xs text-slate-400 hover:text-primary transition-colors">Data Recovery</Link>
             </li>
             <li>

@@ -26,6 +26,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import PanoramaBackground from "@/components/PanoramaBackground";
 import ContactForm from "@/components/ContactForm";
 import Accordion from "@/components/Accordion";
+import EnterpriseCatalog from "@/components/EnterpriseCatalog";
 
 // Services subset to display on home page preview
 const featuredServices = [
@@ -503,6 +504,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* --- 2B. IN-DEPTH ENTERPRISE PRODUCTS & LICENSING --- */}
+      <EnterpriseCatalog compact />
 
       {/* --- 3. ABOUT SKYEAGLE --- */}
       <section id="about" className="section-padding relative z-10 px-6 border-b border-white/5 bg-[#030611]/10">

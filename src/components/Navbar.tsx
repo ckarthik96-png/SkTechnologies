@@ -11,6 +11,7 @@ const navLinks = [
   { name: "Home", href: "/#home" },
   { name: "About", href: "/#about" },
   { name: "Services", href: "/#services" },
+  { name: "Products", href: "/products" },
   { name: "Data Recovery", href: "/#data-recovery" },
   { name: "Refurbished Products", href: "/#refurbished-products" },
   { name: "Portfolio", href: "/#portfolio" },
