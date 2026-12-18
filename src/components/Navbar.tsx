@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const navLinks = [
   { name: "Home", href: "/#home" },
@@ -106,7 +107,10 @@ export default function Navbar() {
         </nav>
 
         {/* Actions container */}
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2.5 sm:gap-3.5">
+          {/* Dark / Light Mode Toggle */}
+          <ThemeToggle />
+
           {/* Always visible "Get Quote" button */}
           <Link
             href="/contact"
