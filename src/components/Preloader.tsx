@@ -33,9 +33,9 @@ export default function Preloader() {
           transition={{ duration: 0.5, ease: "easeInOut" }}
           className="fixed inset-0 z-[9999] bg-[#050816] flex flex-col items-center justify-center gap-4"
         >
-          {/* Glowing Center Logo Symbol */}
-          <div className="relative w-24 h-24 rounded-2xl overflow-hidden bg-white border border-primary/40 p-1.5 flex items-center justify-center shadow-2xl shadow-blue-500/30">
-            <img src="/logo-icon.png" alt="SkyEagle Logo" className="w-full h-full object-contain animate-pulse" />
+          {/* Glowing Center Full Logo */}
+          <div className="relative w-64 sm:w-72 rounded-2xl overflow-hidden bg-white border border-primary/40 px-4 py-3 flex items-center justify-center shadow-2xl shadow-blue-500/30">
+            <img src="/logo.png" alt="SkyEagle Technologies" className="w-full h-auto object-contain animate-pulse" />
           </div>
           
           <motion.div

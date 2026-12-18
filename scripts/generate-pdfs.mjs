@@ -101,11 +101,12 @@ async function buildCompanyProfile() {
     cover.drawCircle({ x: cx, y: cy, size: 22, color: rgb(0.1, 0.22, 0.55), opacity: 0.4, borderColor: PRIMARY, borderWidth: 1 });
   });
 
-  // Embedded Logo
+  // Embedded Full Logo
   try {
-    const logoPngBytes = fs.readFileSync(path.join(process.cwd(), 'public', 'logo-icon.png'));
+    const logoPngBytes = fs.readFileSync(path.join(process.cwd(), 'public', 'logo.png'));
     const logoPng = await doc.embedPng(logoPngBytes);
-    cover.drawImage(logoPng, { x: 40, y: height - 110, width: 60, height: 60 });
+    cover.drawRectangle({ x: 40, y: height - 118, width: 206, height: 68, color: WHITE, borderRadius: 6 });
+    cover.drawImage(logoPng, { x: 46, y: height - 114, width: 194, height: 60 });
   } catch (err) {
     cover.drawCircle({ x: 70, y: height - 80, size: 25, color: PRIMARY });
   }
