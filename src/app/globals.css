@@ -322,6 +322,8 @@ html.light .text-gradient-primary {
 /* Keep white text inside primary / gradient / colored buttons */
 html.light .btn-gradient,
 html.light .btn-gradient *,
+html.light .bg-gradient-to-r.text-white,
+html.light .bg-gradient-to-r.text-white *,
 html.light .bg-primary,
 html.light .bg-primary *,
 html.light .bg-blue-600,

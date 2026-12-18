@@ -78,7 +78,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden xl:flex items-center gap-5">
+        <nav className="hidden xl:flex items-center gap-3.5 2xl:gap-5">
           {navLinks.map((link) => {
             const cleanHref = link.href.replace("/#", "/");
             const isActive =
@@ -90,7 +90,7 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleNavClick(e, link.href)}
-                className={`text-[13px] font-medium relative py-1 transition-colors hover:text-white ${
+                className={`text-[12.5px] 2xl:text-[13px] font-medium relative py-1 whitespace-nowrap transition-colors hover:text-white ${
                   isActive ? "text-white font-semibold" : "text-slate-400"
                 }`}
               >

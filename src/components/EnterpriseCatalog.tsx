@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   Laptop,
@@ -9,6 +9,7 @@ import {
   Server,
   Network,
   Cloud,
+  Boxes,
   CheckCircle2,
   ArrowUpRight,
   Search,
@@ -312,11 +313,62 @@ const catalogData: BrandCatalog[] = [
       },
     ],
   },
+  {
+    id: "business-software",
+    name: "Autodesk, Cloud & Endpoint",
+    tagline: "CAD, Google Workspace, Zoho, Backup & Endpoint Security",
+    description:
+      "Authorized commercial licensing for engineering CAD suites, cloud collaboration platforms, enterprise endpoint security, backup, and business utilities.",
+    icon: Boxes,
+    accent: "from-amber-600 to-orange-500",
+    groups: [
+      {
+        category: "Autodesk & Engineering CAD",
+        badge: "CAD / BIM",
+        items: [
+          "Autodesk AutoCAD & AutoCAD LT (Commercial Annual / Multi-Year)",
+          "Autodesk AEC Collection (Revit, Civil 3D, AutoCAD, Navisworks)",
+          "Autodesk Product Design & Manufacturing Collection (Inventor, Fusion)",
+          "Autodesk 3ds Max, Maya & SketchUp Pro Commercial Licenses",
+        ],
+      },
+      {
+        category: "Google Workspace & Zoho",
+        items: [
+          "Google Workspace Business Starter, Standard & Plus",
+          "Google Workspace Enterprise Standard & Enterprise Plus",
+          "Zoho Workplace, Zoho CRM & Zoho One All-in-One Suite",
+          "Complete Domain DNS, SPF/DKIM/DMARC & Email Migration Support",
+        ],
+      },
+      {
+        category: "Cybersecurity, Backup & Business Apps",
+        items: [
+          "Trend Micro Apex One / Vision One, CrowdStrike Falcon & Bitdefender GravityZone",
+          "Quick Heal Seqrite Endpoint Security & Kaspersky Enterprise",
+          "Veeam Backup & Replication / Acronis Cyber Protect Cloud",
+          "TallyPrime Silver / Gold / Server, Zoom Workplace Pro & TeamViewer Corporate",
+        ],
+      },
+    ],
+  },
 ];
 
 export default function EnterpriseCatalog({ compact = false }: { compact?: boolean }) {
   const [activeTab, setActiveTab] = useState<string>("apple");
   const [searchQuery, setSearchQuery] = useState<string>("");
+
+  useEffect(() => {
+    const handler = (e: Event) => {
+      const custom = e as CustomEvent<string>;
+      if (custom.detail && catalogData.some((b) => b.id === custom.detail)) {
+        setSearchQuery("");
+        setActiveTab(custom.detail);
+      }
+    };
+    window.addEventListener("skyeagle:select-brand", handler);
+    return () => window.removeEventListener("skyeagle:select-brand", handler);
+  }, []);
 
   const activeBrand = catalogData.find((b) => b.id === activeTab) || catalogData[0];
 

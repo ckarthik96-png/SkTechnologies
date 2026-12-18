@@ -490,17 +490,41 @@ export default function Home() {
                   </svg>
                 )
               }
-            ].map((logo, idx) => (
-              <div
-                key={idx}
-                className="flex flex-col items-center justify-center p-4 w-full rounded-xl bg-[#0b0f19]/80 border border-white/5 hover:border-primary/45 hover:shadow-lg hover:shadow-primary/5 transition-all hover:bg-slate-900/50 group"
-              >
-                <div className="mb-2.5 group-hover:scale-110 transition-transform duration-300">
-                  {logo.svg}
-                </div>
-                <span className="text-[10px] font-bold text-slate-400 tracking-wider text-center group-hover:text-white transition-colors">{logo.name}</span>
-              </div>
-            ))}
+            ].map((logo, idx) => {
+              const nameLower = logo.name.toLowerCase();
+              const targetTab = nameLower.includes("apple")
+                ? "apple"
+                : nameLower.includes("microsoft")
+                ? "microsoft"
+                : nameLower.includes("adobe")
+                ? "adobe"
+                : nameLower.includes("dell") || nameLower.includes("hp") || nameLower.includes("lenovo")
+                ? "compute"
+                : nameLower.includes("cisco") || nameLower.includes("fortinet") || nameLower.includes("sophos")
+                ? "networking"
+                : "cloud-workplace";
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  onClick={() => {
+                    window.dispatchEvent(new CustomEvent("skyeagle:select-brand", { detail: targetTab }));
+                    const el = document.getElementById("products");
+                    if (el) {
+                      const top = el.getBoundingClientRect().top + window.scrollY - 88;
+                      window.scrollTo({ top, behavior: "smooth" });
+                    }
+                  }}
+                  title={`Explore ${logo.name} products & licensing`}
+                  className="flex flex-col items-center justify-center p-4 w-full rounded-xl bg-[#0b0f19]/80 border border-white/5 hover:border-primary/45 hover:shadow-lg hover:shadow-primary/5 transition-all hover:bg-slate-900/50 group cursor-pointer"
+                >
+                  <div className="mb-2.5 group-hover:scale-110 transition-transform duration-300">
+                    {logo.svg}
+                  </div>
+                  <span className="text-[10px] font-bold text-slate-400 tracking-wider text-center group-hover:text-white transition-colors">{logo.name}</span>
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>

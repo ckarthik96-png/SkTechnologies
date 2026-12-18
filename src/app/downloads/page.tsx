@@ -16,7 +16,7 @@ const downloads = [
     file: "/downloads/SkyEagle-Company-Profile-2025.pdf",
     size: "~320 KB",
     pages: "3 Pages",
-    updated: "July 2025",
+    updated: "Latest Edition",
     icon: (
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -36,7 +36,7 @@ const downloads = [
     file: "/downloads/SkyEagle-AMC-Service-Sheet-2025.pdf",
     size: "~280 KB",
     pages: "2 Pages",
-    updated: "July 2025",
+    updated: "Latest Edition",
     icon: (
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -50,13 +50,13 @@ const downloads = [
   {
     id: "product-catalog",
     title: "Product Catalog",
-    subtitle: "Hardware, Rentals & IT Services",
+    subtitle: "Apple, Microsoft, Adobe, Hardware & IT Services",
     description:
-      "Full catalog of refurbished laptops, desktops, workstations, monitors, printer rentals, networking equipment, genuine spare parts, and managed IT services with pricing.",
+      "Full catalog of Apple devices, Microsoft & Adobe commercial licenses, refurbished business laptops, desktops, workstations, printer rentals, networking equipment, and managed IT services.",
     file: "/downloads/SkyEagle-Product-Catalog-2025.pdf",
     size: "~350 KB",
     pages: "3 Pages",
-    updated: "July 2025",
+    updated: "Latest Edition",
     icon: (
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
